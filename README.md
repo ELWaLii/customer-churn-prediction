@@ -8,7 +8,7 @@ An end-to-end machine learning project and interactive Streamlit web application
 
 ## Live Demo
 
-- **Streamlit Cloud App:**[ ](https://elwalii-customer-churn-prediction-app-ekkwib.streamlit.app/)**
+- **Streamlit Cloud App:**[ Live Dimo ](https://elwalii-customer-churn-prediction-app-ekkwib.streamlit.app/)**
 
 ---
 
