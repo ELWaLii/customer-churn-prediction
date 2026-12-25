@@ -2,7 +2,7 @@
 
 An end-to-end machine learning project and interactive Streamlit web application that predicts **telecom customer churn** on the imbalanced IBM Telco Customer Churn dataset, explains individual predictions, scores customer cohorts in batch CSV mode, and surfaces actionable retention strategies.
 
-> **Route AI/ML Final Project 3.3 — Solo Submission**
+
 
 ---
 
