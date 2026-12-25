@@ -8,7 +8,7 @@
 ## Author & Sole Developer
 
 | Name | Role | Ownership |
-| :--- | :--- | :---: | :--- |
+| :--- | :--- | :---: | 
 | **Mostaf Ashraf WaliAllah** | Sole Developer (Data Science, ML Engineering, App & QA) | 100% | 
 
 ---
